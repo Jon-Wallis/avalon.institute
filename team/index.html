@@ -33,7 +33,7 @@
   .people { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem .625rem; list-style:none; padding:0; margin:0; }
   .leadership .people { grid-template-columns:1fr; }
   .leadership .person { grid-column:1/-1; }
-  .arts .people { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .arts .people { grid-template-columns:1fr; }
   .person { min-width:0; margin:0; text-align:center; }
   .person--lead { grid-column:1/-1; }
   figure { margin:0; }
@@ -42,6 +42,10 @@
   .person--lead .portrait { width:9rem; border-color:var(--gold); }
   figcaption { margin:.65rem auto 0; min-height:2.5em; font-size:1.125rem; line-height:1.25; color:var(--cream); }
   .person--lead figcaption { min-height:0; }
+  .role { display:block; margin-top:.2rem; font-size:.9rem; font-style:italic; line-height:1.3; color:var(--text-dim); }
+  .group-note { margin:-.85rem 0 1.25rem; text-align:center; font-size:.9rem; font-style:italic; color:var(--text-dim); }
+  .board-roster { width:min(52rem,calc(100% - 3rem)); margin:0 auto 2rem; text-align:center; color:var(--text-dim); font-size:1rem; line-height:1.5; }
+  .board-roster strong { font:400 .75rem/1.5 'Cinzel',serif; letter-spacing:.1em; color:var(--gold); text-transform:uppercase; }
   footer { padding:0 1.25rem 2.5rem; text-align:center; color:var(--text-dim); font-size:1rem; }
   footer .rule { margin-top:0; margin-bottom:1.5rem; }
   @media (max-width:1199px) {
@@ -80,12 +84,13 @@ twq('config','rg7dl');
   <section class="team-group leadership" aria-labelledby="leadership-heading">
     <h2 id="leadership-heading">Leadership</h2>
     <ul class="people">
-    <li class="person person--lead"><figure><span class="portrait"><img src="photos/jonathan-wallis.jpg" alt="Jonathan Wallis" width="640" height="640"/></span><figcaption>Jonathan Wallis</figcaption></figure></li>
-    <li class="person"><figure><span class="portrait"><img src="photos/zenon-mackinnon.jpg" alt="Zénon MacKinnon" width="640" height="640"/></span><figcaption>Zénon MacKinnon</figcaption></figure></li>
+    <li class="person person--lead"><figure><span class="portrait"><img src="photos/jonathan-wallis.jpg" alt="Jonathan Wallis" width="640" height="640"/></span><figcaption>Jonathan Wallis<span class="role">President &amp; Trustee</span></figcaption></figure></li>
+    <li class="person"><figure><span class="portrait"><img src="photos/zenon-mackinnon.jpg" alt="Zenon MacKinnon" width="640" height="640"/></span><figcaption>Zenon MacKinnon<span class="role">Secretary &amp; Treasurer · Editor-in-Chief, Avalon Press</span></figcaption></figure></li>
     </ul>
   </section>
   <section class="team-group fellows" aria-labelledby="fellows-heading">
     <h2 id="fellows-heading">Fellows</h2>
+    <p class="group-note">Unpaid scholarly and artistic affiliates</p>
     <ul class="people">
     <li class="person"><figure><span class="portrait"><img src="photos/stephen-pimentel.jpg" alt="Stephen Pimentel" width="640" height="640" loading="lazy"/></span><figcaption>Stephen Pimentel</figcaption></figure></li>
     <li class="person"><figure><span class="portrait"><img src="photos/brian-pines.jpg" alt="Brian Pines" width="640" height="640" loading="lazy"/></span><figcaption>Brian Pines</figcaption></figure></li>
@@ -100,17 +105,17 @@ twq('config','rg7dl');
     <ul class="people">
     <li class="person"><figure><span class="portrait"><img src="photos/michael-edward-johnson.jpg" alt="Michael Edward Johnson" width="640" height="640" loading="lazy"/></span><figcaption>Michael Edward Johnson</figcaption></figure></li>
     <li class="person"><figure><span class="portrait"><img src="photos/keoni-gandall.jpg" alt="Keoni Gandall" width="640" height="640" loading="lazy"/></span><figcaption>Keoni Gandall</figcaption></figure></li>
-    <li class="person"><figure><span class="portrait"><img src="photos/york-westenhaver.jpg" alt="York Westenhaver" width="640" height="640" loading="lazy"/></span><figcaption>York Westenhaver</figcaption></figure></li>
+    <li class="person"><figure><span class="portrait"><img src="photos/york-westenhaver.jpg" alt="York Westenhaver" width="640" height="640" loading="lazy"/></span><figcaption>York Westenhaver<span class="role">Trustee</span></figcaption></figure></li>
     </ul>
   </section>
   <section class="team-group arts" aria-labelledby="arts-heading">
     <h2 id="arts-heading">Avalon Arts</h2>
     <ul class="people">
-    <li class="person"><figure><span class="portrait"><img src="photos/michael-curzi.jpg" alt="Michael Curzi" width="640" height="640" loading="lazy"/></span><figcaption>Michael Curzi</figcaption></figure></li>
     <li class="person"><figure><span class="portrait"><img src="photos/lola-guthrie.jpg" alt="Lola Guthrie" width="640" height="640" loading="lazy"/></span><figcaption>Lola Guthrie</figcaption></figure></li>
     </ul>
   </section>
 </main>
+<aside class="board-roster" aria-label="Board of Trustees"><strong>Board of Trustees:</strong> Jonathan Wallis (President) · York Westenhaver · Clayton Rabideau<br/><strong>Officers:</strong> Jonathan Wallis, President · Zenon MacKinnon, Secretary &amp; Treasurer</aside>
 <footer><div class="rule" aria-hidden="true"><span>◇</span></div><a href="../">The Avalon Institute</a> · San Francisco</footer>
 </body>
 </html>
