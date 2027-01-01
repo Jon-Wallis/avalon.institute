@@ -1,0 +1,24 @@
+{
+  "slug": "53fdadde",
+  "id": "53fdadde79fb3ce8f882",
+  "phash64": "26ff9936c01ec509",
+  "series": "qing-1890",
+  "version": 2,
+  "title": "Qing Empire & East Asia: Regular State Extraction, c. 1890–1894",
+  "short_title": "Qing 1890-94 v3.1",
+  "date": "2027-01-02",
+  "status": "current",
+  "status_url": "https://avalon.institute/m/53fdadde",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "qing_1890_v3_twitter.png",
+  "supersedes": [
+    "https://avalon.institute/m/78eef97d"
+  ],
+  "superseded_by": null,
+  "errata": [],
+  "published_at": "2027-01-01T23:28:09Z",
+  "deprecated_at": null,
+  "deprecation_reason": null
+}

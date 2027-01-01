@@ -1,0 +1,53 @@
+{
+  "schema": "IC3-Registry-v1",
+  "status_base": "avalon.institute/m/",
+  "updated_at": "2027-01-01T23:34:04Z",
+  "plates": {
+    "78eef97d": {
+      "slug": "78eef97d",
+      "id": "78eef97d12f118af0608",
+      "phash64": "26ff9926c017858b",
+      "series": "qing-1890",
+      "version": 1,
+      "title": "Qing Empire & East Asia: Regular State Extraction, c. 1890–1894",
+      "short_title": "Qing 1890-94 v3",
+      "date": "2027-01-02",
+      "status": "deprecated",
+      "status_url": "https://avalon.institute/m/78eef97d",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "qing_1890_v3_twitter.png",
+      "supersedes": [],
+      "superseded_by": "https://avalon.institute/m/53fdadde",
+      "errata": [],
+      "published_at": "2027-01-01T13:55:53Z",
+      "deprecated_at": "2027-01-01T23:28:09Z",
+      "deprecation_reason": "Superseded by v3.1 scholarly & cartographic polish (Inner/Outer Mongolia split, Tonkin vs Annam/Laos split, Qing interior relief extraction, inland-only Stieler rims, census-aligned demography, 52 Jan 1894 LoCs)"
+    },
+    "53fdadde": {
+      "slug": "53fdadde",
+      "id": "53fdadde79fb3ce8f882",
+      "phash64": "26ff9936c01ec509",
+      "series": "qing-1890",
+      "version": 2,
+      "title": "Qing Empire & East Asia: Regular State Extraction, c. 1890–1894",
+      "short_title": "Qing 1890-94 v3.1",
+      "date": "2027-01-02",
+      "status": "current",
+      "status_url": "https://avalon.institute/m/53fdadde",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "qing_1890_v3_twitter.png",
+      "supersedes": [
+        "https://avalon.institute/m/78eef97d"
+      ],
+      "superseded_by": null,
+      "errata": [],
+      "published_at": "2027-01-01T23:28:09Z",
+      "deprecated_at": null,
+      "deprecation_reason": null
+    }
+  }
+}
