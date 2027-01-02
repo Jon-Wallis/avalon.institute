@@ -7,7 +7,7 @@
   "title": "Greater Mediterranean: Regular State Extraction, c. 1575 CE",
   "short_title": "Mediterranean 1575 v3.1",
   "date": "2027-01-02",
-  "status": "current",
+  "status": "deprecated",
   "status_url": "https://avalon.institute/m/18e9357e",
   "schema": "IC3",
   "encoding": "colmajor_noxor",
@@ -16,9 +16,9 @@
   "supersedes": [
     "https://avalon.institute/m/d376c1c3"
   ],
-  "superseded_by": null,
+  "superseded_by": "https://avalon.institute/m/d1eab353",
   "errata": [],
   "published_at": "2027-01-02T04:08:21Z",
-  "deprecated_at": null,
-  "deprecation_reason": null
+  "deprecated_at": "2027-01-02T06:19:09Z",
+  "deprecation_reason": "Superseded by med-1575 v4 (https://avalon.institute/m/d1eab353)"
 }

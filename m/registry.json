@@ -1,7 +1,7 @@
 {
   "schema": "IC3-Registry-v1",
   "status_base": "avalon.institute/m/",
-  "updated_at": "2027-01-02T04:08:21Z",
+  "updated_at": "2027-01-02T06:19:09Z",
   "plates": {
     "cd6d6bc0": {
       "slug": "cd6d6bc0",
@@ -244,7 +244,7 @@
       "title": "Greater Mediterranean: Regular State Extraction, c. 1575 CE",
       "short_title": "Mediterranean 1575 v3.1",
       "date": "2027-01-02",
-      "status": "current",
+      "status": "deprecated",
       "status_url": "https://avalon.institute/m/18e9357e",
       "schema": "IC3",
       "encoding": "colmajor_noxor",
@@ -253,9 +253,33 @@
       "supersedes": [
         "https://avalon.institute/m/d376c1c3"
       ],
-      "superseded_by": null,
+      "superseded_by": "https://avalon.institute/m/d1eab353",
       "errata": [],
       "published_at": "2027-01-02T04:08:21Z",
+      "deprecated_at": "2027-01-02T06:19:09Z",
+      "deprecation_reason": "Superseded by med-1575 v4 (https://avalon.institute/m/d1eab353)"
+    },
+    "d1eab353": {
+      "slug": "d1eab353",
+      "id": "d1eab353d366130ebef4",
+      "phash64": "2d3ebed14a4181bc",
+      "series": "med-1575",
+      "version": 4,
+      "title": "Greater Mediterranean: Regular State Extraction, c. 1575 CE",
+      "short_title": "Mediterranean 1575 v3.1",
+      "date": "2027-01-02",
+      "status": "current",
+      "status_url": "https://avalon.institute/m/d1eab353",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "med_1575_twitter.png",
+      "supersedes": [
+        "https://avalon.institute/m/18e9357e"
+      ],
+      "superseded_by": null,
+      "errata": [],
+      "published_at": "2027-01-02T06:19:09Z",
       "deprecated_at": null,
       "deprecation_reason": null
     }
