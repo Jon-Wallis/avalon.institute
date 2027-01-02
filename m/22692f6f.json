@@ -1,0 +1,24 @@
+{
+  "slug": "22692f6f",
+  "id": "22692f6f9004f05a1ce4",
+  "phash64": "6e1f95ca4070f1a9",
+  "series": "eurasia-800ce",
+  "version": 2,
+  "title": "Western Eurasia & Mediterranean: Regular State Extraction, c. 800 CE",
+  "short_title": "Eurasia 800CE v3.1",
+  "date": "2027-01-02",
+  "status": "current",
+  "status_url": "https://avalon.institute/m/22692f6f",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "eurasia_800ce_v3_twitter.png",
+  "supersedes": [
+    "https://avalon.institute/m/cde9fd87"
+  ],
+  "superseded_by": null,
+  "errata": [],
+  "published_at": "2027-01-01T23:30:10Z",
+  "deprecated_at": null,
+  "deprecation_reason": null
+}
