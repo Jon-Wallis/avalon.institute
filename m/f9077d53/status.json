@@ -1,0 +1,24 @@
+{
+  "slug": "f9077d53",
+  "id": "f9077d53118c6b12c7de",
+  "phash64": "262ccbdf2d31930c",
+  "series": "east-asia-245ce",
+  "version": 3,
+  "title": "East Asia & Three Kingdoms: Regular State Extraction, c. 245 CE",
+  "short_title": "EastAsia 245CE v3.1",
+  "date": "2027-01-02",
+  "status": "deprecated",
+  "status_url": "https://avalon.institute/m/f9077d53",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "east_asia_245ce_v3_twitter.png",
+  "supersedes": [
+    "https://avalon.institute/m/10763fa1"
+  ],
+  "superseded_by": "https://avalon.institute/m/b33c95f5",
+  "errata": [],
+  "published_at": "2027-01-01T23:34:04Z",
+  "deprecated_at": "2027-01-02T00:11:03Z",
+  "deprecation_reason": "v3.1.2 ship candidate: low-info dot disclosure in subtitle+legend, 2-line SHANYUE UPLANDS on bare Kuaiji-Wuyi core (p2=0.041), Wei Xian (Laixiang HQ), 0 dense-pixel maritime crossings across all 4 routes, 88 GDW + 10 paleolake split, 10/10 era_intake sync, passed ChatGPT/Codex LoC/vassal/extraction review (VERDICT: SHIP_READY)"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "10763fa1",
+  "id": "10763fa1de7bd04f8513",
+  "phash64": "262cdbfe0d91b20c",
+  "series": "east-asia-245ce",
+  "version": 2,
+  "title": "East Asia & Three Kingdoms: Regular State Extraction, c. 245 CE",
+  "short_title": "EastAsia 245CE v3.1",
+  "date": "2027-01-02",
+  "status": "deprecated",
+  "status_url": "https://avalon.institute/m/10763fa1",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "east_asia_245ce_v3_twitter.png",
+  "supersedes": [
+    "https://avalon.institute/m/8ca572a3"
+  ],
+  "superseded_by": "https://avalon.institute/m/f9077d53",
+  "errata": [],
+  "published_at": "2027-01-01T23:18:57Z",
+  "deprecated_at": "2027-01-01T23:34:04Z",
+  "deprecation_reason": "v3.1.1 update: tightened dendritic Eastern Wu uplands, downgraded Daifang-Samhan-Ito to thin dashed coastal trade track (removed Seto trunk), 0 LoC clips, separated Bulk/Relay/Sea Trade legend"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "8ca572a3",
+  "id": "8ca572a3c59a4390ed61",
+  "phash64": "262ccbff0d91930c",
+  "series": "east-asia-245ce",
+  "version": 1,
+  "title": "East Asia & Three Kingdoms: Regular State Extraction, c. 245 CE",
+  "short_title": "EastAsia 245CE v3",
+  "date": "2027-01-01",
+  "status": "deprecated",
+  "status_url": "https://avalon.institute/m/8ca572a3",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "east_asia_245ce_v3_twitter.png",
+  "supersedes": [],
+  "superseded_by": "https://avalon.institute/m/10763fa1",
+  "errata": [],
+  "published_at": "2027-01-01T13:55:53Z",
+  "deprecated_at": "2027-01-01T23:18:57Z",
+  "deprecation_reason": "v3.1 pre-ship audit: dotless low-info rough zones, out-of-scope mask, inland Stieler rims, Nanzhong reach & Wushan seam fix, 0-clip smooth LoC & Sichuan/Lingnan balance"
+}

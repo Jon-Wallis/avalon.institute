@@ -1,0 +1,24 @@
+{
+  "slug": "b33c95f5",
+  "id": "b33c95f507b7cb9375fd",
+  "phash64": "262ccbdf2d31930c",
+  "series": "east-asia-245ce",
+  "version": 4,
+  "title": "East Asia & Three Kingdoms: Regular State Extraction, c. 245 CE",
+  "short_title": "EastAsia 245CE v3.1.2",
+  "date": "2027-01-02",
+  "status": "current",
+  "status_url": "https://avalon.institute/m/b33c95f5",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "east_asia_245ce_v3_twitter.png",
+  "supersedes": [
+    "https://avalon.institute/m/f9077d53"
+  ],
+  "superseded_by": null,
+  "errata": [],
+  "published_at": "2027-01-02T00:11:03Z",
+  "deprecated_at": null,
+  "deprecation_reason": null
+}
