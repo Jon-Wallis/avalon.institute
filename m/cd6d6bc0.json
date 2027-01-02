@@ -1,0 +1,22 @@
+{
+  "slug": "cd6d6bc0",
+  "id": "cd6d6bc034b30d34a513",
+  "phash64": "2d3ebed1424191bc",
+  "series": "med-1575",
+  "version": 1,
+  "title": "Greater Mediterranean: Regular Tax Control, c. 1575 CE",
+  "short_title": "Mediterranean 1575 v3",
+  "date": "2027-01-02",
+  "status": "deprecated",
+  "status_url": "https://avalon.institute/m/cd6d6bc0",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "med_1575_twitter.png",
+  "supersedes": [],
+  "superseded_by": "https://avalon.institute/m/d376c1c3",
+  "errata": [],
+  "published_at": "2027-01-01T12:29:04Z",
+  "deprecated_at": "2027-01-02T01:13:08Z",
+  "deprecation_reason": "Superseded by Methodology v3.1 rebuild (d376c1c3) after 5-round independent ChatGPT/Codex audit: 36 hi-res GDW reservoir cells restored dry, structurally 0%-circularity pure-geographic D1-Clean demography, exact 0.0000 wet-fraction mounted T_info relays, 0 exact subpixel LoC crossings, boundary-split Oct 1575 conflict zones, independent alpha=0 sovereignty guard, cross-tagged Castilian Relaciones, and relief-only out-of-scope margins."
+}

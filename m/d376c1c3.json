@@ -1,0 +1,24 @@
+{
+  "slug": "d376c1c3",
+  "id": "d376c1c3aa910bea5495",
+  "phash64": "2d3ebed1424381bc",
+  "series": "med-1575",
+  "version": 2,
+  "title": "Greater Mediterranean: Regular State Extraction, c. 1575 CE",
+  "short_title": "Mediterranean 1575 v3.1",
+  "date": "2027-01-02",
+  "status": "deprecated",
+  "status_url": "https://avalon.institute/m/d376c1c3",
+  "schema": "IC3",
+  "encoding": "colmajor_noxor",
+  "dims": "2192x1449",
+  "source_file": "med_1575_twitter.png",
+  "supersedes": [
+    "https://avalon.institute/m/cd6d6bc0"
+  ],
+  "superseded_by": "https://avalon.institute/m/18e9357e",
+  "errata": [],
+  "published_at": "2027-01-02T01:13:08Z",
+  "deprecated_at": "2027-01-02T04:08:21Z",
+  "deprecation_reason": "Enlarged museum-grade 6-element bottom-left legend clarifying tributary solid-hatch vs low/0-tribute tick encoding, dual ●/○ direct-state extraction swatch, and out-of-scope dot-omission disclosure (identical verified v3.1 scientific model)."
+}

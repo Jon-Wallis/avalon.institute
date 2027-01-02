@@ -1,8 +1,30 @@
 {
   "schema": "IC3-Registry-v1",
   "status_base": "avalon.institute/m/",
-  "updated_at": "2027-01-02T01:13:08Z",
+  "updated_at": "2027-01-02T04:08:21Z",
   "plates": {
+    "cd6d6bc0": {
+      "slug": "cd6d6bc0",
+      "id": "cd6d6bc034b30d34a513",
+      "phash64": "2d3ebed1424191bc",
+      "series": "med-1575",
+      "version": 1,
+      "title": "Greater Mediterranean: Regular Tax Control, c. 1575 CE",
+      "short_title": "Mediterranean 1575 v3",
+      "date": "2027-01-02",
+      "status": "deprecated",
+      "status_url": "https://avalon.institute/m/cd6d6bc0",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "med_1575_twitter.png",
+      "supersedes": [],
+      "superseded_by": "https://avalon.institute/m/d376c1c3",
+      "errata": [],
+      "published_at": "2027-01-01T12:29:04Z",
+      "deprecated_at": "2027-01-02T01:13:08Z",
+      "deprecation_reason": "Superseded by Methodology v3.1 rebuild (d376c1c3) after 5-round independent ChatGPT/Codex audit: 36 hi-res GDW reservoir cells restored dry, structurally 0%-circularity pure-geographic D1-Clean demography, exact 0.0000 wet-fraction mounted T_info relays, 0 exact subpixel LoC crossings, boundary-split Oct 1575 conflict zones, independent alpha=0 sovereignty guard, cross-tagged Castilian Relaciones, and relief-only out-of-scope margins."
+    },
     "78eef97d": {
       "slug": "78eef97d",
       "id": "78eef97d12f118af0608",
@@ -25,30 +47,6 @@
       "deprecated_at": "2027-01-01T23:28:09Z",
       "deprecation_reason": "Superseded by v3.1 scholarly & cartographic polish (Inner/Outer Mongolia split, Tonkin vs Annam/Laos split, Qing interior relief extraction, inland-only Stieler rims, census-aligned demography, 52 Jan 1894 LoCs)"
     },
-    "53fdadde": {
-      "slug": "53fdadde",
-      "id": "53fdadde79fb3ce8f882",
-      "phash64": "26ff9936c01ec509",
-      "series": "qing-1890",
-      "version": 2,
-      "title": "Qing Empire & East Asia: Regular State Extraction, c. 1890–1894",
-      "short_title": "Qing 1890-94 v3.1",
-      "date": "2027-01-02",
-      "status": "current",
-      "status_url": "https://avalon.institute/m/53fdadde",
-      "schema": "IC3",
-      "encoding": "colmajor_noxor",
-      "dims": "2192x1449",
-      "source_file": "qing_1890_v3_twitter.png",
-      "supersedes": [
-        "https://avalon.institute/m/78eef97d"
-      ],
-      "superseded_by": null,
-      "errata": [],
-      "published_at": "2027-01-01T23:28:09Z",
-      "deprecated_at": null,
-      "deprecation_reason": null
-    },
     "cde9fd87": {
       "slug": "cde9fd87",
       "id": "cde9fd873f0ee3b3e9ad",
@@ -70,30 +68,6 @@
       "published_at": "2027-01-01T13:55:53Z",
       "deprecated_at": "2027-01-01T23:30:10Z",
       "deprecation_reason": "Superseded by eurasia-800ce v2 (https://avalon.institute/m/22692f6f)"
-    },
-    "22692f6f": {
-      "slug": "22692f6f",
-      "id": "22692f6f9004f05a1ce4",
-      "phash64": "6e1f95ca4070f1a9",
-      "series": "eurasia-800ce",
-      "version": 2,
-      "title": "Western Eurasia & Mediterranean: Regular State Extraction, c. 800 CE",
-      "short_title": "Eurasia 800CE v3.1",
-      "date": "2027-01-02",
-      "status": "current",
-      "status_url": "https://avalon.institute/m/22692f6f",
-      "schema": "IC3",
-      "encoding": "colmajor_noxor",
-      "dims": "2192x1449",
-      "source_file": "eurasia_800ce_v3_twitter.png",
-      "supersedes": [
-        "https://avalon.institute/m/cde9fd87"
-      ],
-      "superseded_by": null,
-      "errata": [],
-      "published_at": "2027-01-01T23:30:10Z",
-      "deprecated_at": null,
-      "deprecation_reason": null
     },
     "8ca572a3": {
       "slug": "8ca572a3",
@@ -141,6 +115,54 @@
       "deprecated_at": "2027-01-01T23:34:04Z",
       "deprecation_reason": "v3.1.1 update: tightened dendritic Eastern Wu uplands, downgraded Daifang-Samhan-Ito to thin dashed coastal trade track (removed Seto trunk), 0 LoC clips, separated Bulk/Relay/Sea Trade legend"
     },
+    "53fdadde": {
+      "slug": "53fdadde",
+      "id": "53fdadde79fb3ce8f882",
+      "phash64": "26ff9936c01ec509",
+      "series": "qing-1890",
+      "version": 2,
+      "title": "Qing Empire & East Asia: Regular State Extraction, c. 1890–1894",
+      "short_title": "Qing 1890-94 v3.1",
+      "date": "2027-01-02",
+      "status": "current",
+      "status_url": "https://avalon.institute/m/53fdadde",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "qing_1890_v3_twitter.png",
+      "supersedes": [
+        "https://avalon.institute/m/78eef97d"
+      ],
+      "superseded_by": null,
+      "errata": [],
+      "published_at": "2027-01-01T23:28:09Z",
+      "deprecated_at": null,
+      "deprecation_reason": null
+    },
+    "22692f6f": {
+      "slug": "22692f6f",
+      "id": "22692f6f9004f05a1ce4",
+      "phash64": "6e1f95ca4070f1a9",
+      "series": "eurasia-800ce",
+      "version": 2,
+      "title": "Western Eurasia & Mediterranean: Regular State Extraction, c. 800 CE",
+      "short_title": "Eurasia 800CE v3.1",
+      "date": "2027-01-02",
+      "status": "current",
+      "status_url": "https://avalon.institute/m/22692f6f",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "eurasia_800ce_v3_twitter.png",
+      "supersedes": [
+        "https://avalon.institute/m/cde9fd87"
+      ],
+      "superseded_by": null,
+      "errata": [],
+      "published_at": "2027-01-01T23:30:10Z",
+      "deprecated_at": null,
+      "deprecation_reason": null
+    },
     "f9077d53": {
       "slug": "f9077d53",
       "id": "f9077d53118c6b12c7de",
@@ -186,6 +208,54 @@
       "superseded_by": null,
       "errata": [],
       "published_at": "2027-01-02T00:11:03Z",
+      "deprecated_at": null,
+      "deprecation_reason": null
+    },
+    "d376c1c3": {
+      "slug": "d376c1c3",
+      "id": "d376c1c3aa910bea5495",
+      "phash64": "2d3ebed1424381bc",
+      "series": "med-1575",
+      "version": 2,
+      "title": "Greater Mediterranean: Regular State Extraction, c. 1575 CE",
+      "short_title": "Mediterranean 1575 v3.1",
+      "date": "2027-01-02",
+      "status": "deprecated",
+      "status_url": "https://avalon.institute/m/d376c1c3",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "med_1575_twitter.png",
+      "supersedes": [
+        "https://avalon.institute/m/cd6d6bc0"
+      ],
+      "superseded_by": "https://avalon.institute/m/18e9357e",
+      "errata": [],
+      "published_at": "2027-01-02T01:13:08Z",
+      "deprecated_at": "2027-01-02T04:08:21Z",
+      "deprecation_reason": "Enlarged museum-grade 6-element bottom-left legend clarifying tributary solid-hatch vs low/0-tribute tick encoding, dual ●/○ direct-state extraction swatch, and out-of-scope dot-omission disclosure (identical verified v3.1 scientific model)."
+    },
+    "18e9357e": {
+      "slug": "18e9357e",
+      "id": "18e9357e4b6421bec640",
+      "phash64": "2d3ebed14a4181bc",
+      "series": "med-1575",
+      "version": 3,
+      "title": "Greater Mediterranean: Regular State Extraction, c. 1575 CE",
+      "short_title": "Mediterranean 1575 v3.1",
+      "date": "2027-01-02",
+      "status": "current",
+      "status_url": "https://avalon.institute/m/18e9357e",
+      "schema": "IC3",
+      "encoding": "colmajor_noxor",
+      "dims": "2192x1449",
+      "source_file": "med_1575_twitter.png",
+      "supersedes": [
+        "https://avalon.institute/m/d376c1c3"
+      ],
+      "superseded_by": null,
+      "errata": [],
+      "published_at": "2027-01-02T04:08:21Z",
       "deprecated_at": null,
       "deprecation_reason": null
     }
